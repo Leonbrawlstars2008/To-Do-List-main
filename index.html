@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Todo List</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href='data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5" fill="%23f1c40f"/></svg>' type="image/svg+xml">
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css"
+  />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/weather-icons/2.0.10/css/weather-icons.min.css"
+  />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/weather-icons/2.0.10/css/weather-icons-wind.min.css"
+  />
+ 
+
+</head>
+<body>
+  <div class="container">
+    <div class="todo-app">
+      <h1>TODO LIST</h1>
+      <div class="header">
+        <div class="search-box">
+          <input type="text" id="search" placeholder="Search note..." />
+        </div>
+        <button class="filter-btn" id="filter-btn">ALL ▼</button>
+        <button class="clear-btn" id="clear-btn">Clear</button>
+        <button class="theme-btn" id="theme-btn">☀️</button>
+      </div>
+
+      <div class="tasks" id="tasks-list">
+  
+      </div>
+
+      <div class="add-task">
+        <input type="text" id="new-task" placeholder="Add new task..." />
+        <button id="add-btn">+</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="javascript.js"></script>
+</body>
+</html>
